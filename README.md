@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <br>
-<p align="center">Fullstack developer based in Morocco ☀</p>
+<p align="center">Software Engineer based in Morocco ☀</p>
 <p align="center">Reach out to me on <a href="mailto:souhail@proup24.com">proup24@gmail.com</a> 📫</p>
 <br>
